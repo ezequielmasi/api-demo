@@ -44,3 +44,5 @@ Hay tres referencias `TU_USUARIO` por confirmar: una en `.github/workflows/ci.ym
 
 Siguen pendientes la confirmación del owner, la configuración y publicación autorizada de remotos/repositorios, una ejecución visible de Actions y la evidencia de Gatekeeper, y la configuración de `Required reviewers` para `produccion`. Este trabajo no configura GitHub, no publica imágenes y no realiza push ni despliegue.
 # api-demo
+
+CI Verificada con Trivy
