@@ -13,7 +13,7 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: TU_USUARIO/ci-central/.github/workflows/docker-ci.yml@main
+    uses: ezequielmasi/ci-central/.github/workflows/docker-ci.yml@main
     with:
       image-name: api-demo
     secrets: inherit
